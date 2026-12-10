@@ -44,7 +44,7 @@ nltk==3.9.1
 numpy==2.0.2
 packaging==24.2
 pandas==2.2.3
-pillow==11.0.0
+pillow==13.0.0
 pip-autoremove==0.10.0
 plotly==5.24.1
 preshed==3.0.9
